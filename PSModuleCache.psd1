@@ -10,7 +10,7 @@
 
     RootModule           = 'PSModuleCache'
 
-    ModuleVersion        = '2.2'
+    ModuleVersion        = '2.3'
 
     CompatiblePSEditions = @()
 
