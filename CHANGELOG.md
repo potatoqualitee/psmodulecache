@@ -2,6 +2,13 @@
 
 ## Release Notes
 
+### v6.4
+Add pin actions/cache to a commit SHA (#68). Thanks to Jakub Jareš (nohwnd).
+
+### v6.3
+
+Updated the actions/cache action from version v4.2.0 to v5.0.5 (#67). Thanks to Christian Piet (Manbearpiet).
+
 ### v6.2.1
 Upgrade to actions/cache v4.2.0. Thanks to David Gardiner (flcdrg)
 
